@@ -1,0 +1,85 @@
+#title-section h1{
+    font-family: "Sacramento", cursive;
+    font-weight: 900;
+    font-style: normal;
+    color: #39A7FF;
+}
+h2{
+    font-family: "Inter", sans-serif;
+}
+
+h3{
+    font-family: "Inter", sans-serif;
+}
+#title-section{
+    background-color: #E0F4FF;
+}
+
+#title-section h2{
+    font-weight: 300;
+    color: #0B1F3A;
+}
+
+.profile-image{
+    height: 200px;
+    border-radius: 50%;
+    border-color: wheat;
+}
+
+p{
+    font-family: "Inter", sans-serif;
+    color: #0B1F3A;
+}
+li{
+    font-family: "Inter", sans-serif;
+    color: #0B1F3A;
+}
+.intro-container{
+    background-color: #FFEED9;
+    border-radius: 45%;
+}
+#intro-section h2{
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    color: #39A7FF;
+
+}
+.hero-laptop{
+    max-height: 400px;
+    object-fit: contain;
+}
+
+#experience-section h2{
+    font-weight: 600;
+    color: #0B1F3A;
+}
+
+.card-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.card-cover ul li>div{
+    background-color: white;
+    border-radius: 50%;
+}
+
+.card-cover li{
+    color: white;
+}
+
+
+
+#skills-section>div{
+    background-color: #ffeed9
+}
+
+#projects-section .project-name{
+    color: #39A7FF;
+    font-weight: 600;
+}
+
+#footer-section>div{
+    background-color: #E0F4FF;
+}

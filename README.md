@@ -14,8 +14,6 @@ View the webpage here:
 
 [Live Demo](https://dorraboussetta.github.io/personal_website/)
 
-Replace `REPOSITORY-NAME` with the actual name of the repository.
-
 ## Technologies Used
 
 - HTML
